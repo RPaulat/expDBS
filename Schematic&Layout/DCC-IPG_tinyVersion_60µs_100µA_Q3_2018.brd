@@ -1,9 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE eagle SYSTEM "eagle.dtd">
-<eagle version="6.5.0">
+<eagle version="9.6.2">
 <drawing>
 <settings>
 <setting alwaysvectorfont="no"/>
+<setting keepoldvectorfont="yes"/>
 <setting verticaltext="up"/>
 </settings>
 <grid distance="0.01" unitdist="mil" unit="mil" style="dots" multiple="1" display="yes" altdistance="0.025" altunitdist="inch" altunit="mil"/>
@@ -449,16 +450,23 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 <param name="slThermalsForVias" value="0"/>
 <param name="dpMaxLengthDifference" value="10mm"/>
 <param name="dpGapFactor" value="2.5"/>
-<param name="checkGrid" value="0"/>
 <param name="checkAngle" value="0"/>
 <param name="checkFont" value="1"/>
 <param name="checkRestrict" value="1"/>
+<param name="checkStop" value="0"/>
+<param name="checkValues" value="0"/>
+<param name="checkNames" value="1"/>
+<param name="checkWireStubs" value="1"/>
+<param name="checkPolygonWidth" value="0"/>
 <param name="useDiameter" value="31"/>
 <param name="maxErrors" value="999999"/>
 </designrules>
 <autorouter>
 <pass name="Default">
 <param name="RoutingGrid" value="9.84251969mil"/>
+<param name="AutoGrid" value="1"/>
+<param name="Efforts" value="0"/>
+<param name="TopRouterVariant" value="1"/>
 <param name="tpViaShape" value="round"/>
 <param name="PrefDir.1" value="-"/>
 <param name="PrefDir.2" value="0"/>
@@ -576,7 +584,7 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 <attribute name="NAME" x="50.53213125" y="67.23804375" size="0.3048" layer="25" rot="R90"/>
 <attribute name="VALUE" x="45.60800625" y="67.749928125" size="0.3048" layer="27" rot="R180"/>
 </element>
-<element name="REEDSCHALTER" library="MTL-Eagle-Bibliothek" package="PRX+2452" value="PRX+2430-0001, PIC GmbH" x="53.14560625" y="63.36325" smashed="yes" rot="R180">
+<element name="REED-SWITCH" library="MTL-Eagle-Bibliothek" package="PRX+2452" value="PRX+2430-0001, PIC GmbH" x="53.14560625" y="63.36325" smashed="yes" rot="R180">
 <attribute name="NAME" x="50.469075" y="63.38004375" size="0.3048" layer="25" rot="R90"/>
 <attribute name="VALUE" x="50.9858" y="63.27924375" size="0.3048" layer="27" rot="R90"/>
 </element>
@@ -594,11 +602,11 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 </element>
 <element name="C2" library="rcl" package="C0201" value="0,1u/25V/10%" x="53.803575" y="70.471553125" smashed="yes">
 <attribute name="NAME" x="52.971675" y="70.811253125" size="0.3048" layer="25"/>
-<attribute name="VALUE" x="53.785475" y="74.707203125" size="0.3048" layer="27" rot="R90"/>
+<attribute name="VALUE" x="54.483975" y="71.91498125" size="0.3048" layer="27" rot="R90"/>
 </element>
 <element name="C1" library="rcl" package="C0201" value="47n/25V/10%" x="53.807978125" y="71.04518125" smashed="yes">
 <attribute name="NAME" x="54.046028125" y="71.36258125" size="0.3048" layer="25" rot="R90"/>
-<attribute name="VALUE" x="53.807603125" y="73.26768125" size="0.3048" layer="27" rot="R90"/>
+<attribute name="VALUE" x="53.807603125" y="73.7269125" size="0.3048" layer="27" rot="R90"/>
 </element>
 <element name="E1+" library="testpad" package="TP07SQ" value="TPTP07SQ" x="47.208696875" y="66.196384375" smashed="yes">
 <attribute name="NAME" x="46.377353125" y="66.127846875" size="0.3048" layer="25" font="vector" rot="R180"/>
@@ -649,8 +657,8 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 <attribute name="VALUE" x="48.355865625" y="72.431603125" size="0.3048" layer="27" rot="R90"/>
 </element>
 <element name="LED1" library="Eigene-Eagle-Bibliothek" package="LED_0403" value="LED-SMD-KINGBRIGHT_0402" x="50.489103125" y="70.307328125" smashed="yes" rot="R90">
-<attribute name="VALUE" x="50.624103125" y="74.149203125" size="0.254" layer="27" rot="R90"/>
 <attribute name="NAME" x="50.144728125" y="69.942328125" size="0.254" layer="25" rot="R90"/>
+<attribute name="VALUE" x="50.482878125" y="74.049634375" size="0.254" layer="27" rot="R90"/>
 </element>
 <element name="R9" library="rcl" package="R0201" value="560R/1%" x="50.46265625" y="68.73875" smashed="yes" rot="R90">
 <attribute name="NAME" x="50.14515625" y="68.818125" size="0.254" layer="25" rot="R180"/>
@@ -660,37 +668,41 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 <attribute name="NAME" x="48.079153125" y="64.411065625" size="0.3048" layer="25" rot="R270"/>
 <attribute name="VALUE" x="45.238828125" y="63.5913125" size="0.3048" layer="27"/>
 </element>
-<element name="-1" library="testpad" package="TP11SQ" value="TPTP11SQ" x="54.816284375" y="63.237390625" rot="MR0">
-<attribute name="TP_SIGNAL_NAME" value="" x="54.816284375" y="63.237390625" size="1.778" layer="28" rot="MR0" display="off"/>
+<element name="-1" library="testpad" package="TP11SQ" value="TPTP11SQ" x="54.816284375" y="63.237390625" smashed="yes" rot="MR0">
+<attribute name="NAME" x="55.366184375" y="63.837290625" size="1.27" layer="26" rot="MR0"/>
+<attribute name="TP_SIGNAL_NAME" value="" x="54.816284375" y="60.697390625" size="1" layer="38" rot="MR0"/>
+<attribute name="VALUE" x="55.324284375" y="62.602390625" size="0.0254" layer="28" rot="MR0"/>
 </element>
-<element name="+1" library="testpad" package="TP11SQ" value="TPTP11SQ" x="47.817753125" y="63.265140625" rot="MR0">
-<attribute name="TP_SIGNAL_NAME" value="" x="47.817753125" y="63.265140625" size="1.778" layer="28" rot="MR0" display="off"/>
+<element name="+1" library="testpad" package="TP11SQ" value="TPTP11SQ" x="47.817753125" y="63.265140625" smashed="yes" rot="MR0">
+<attribute name="NAME" x="48.367653125" y="63.865040625" size="1.27" layer="26" rot="MR0"/>
+<attribute name="TP_SIGNAL_NAME" value="" x="47.817753125" y="60.725140625" size="1" layer="38" rot="MR0"/>
+<attribute name="VALUE" x="48.325753125" y="62.630140625" size="0.0254" layer="28" rot="MR0"/>
 </element>
 <element name="VDD(3)" library="testpad" package="TP04SQ" value="TPTP04SQ" x="55.03036875" y="69.176140625" smashed="yes" rot="MR0">
 <attribute name="NAME" x="55.58026875" y="69.776040625" size="0.254" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="55.53836875" y="68.541140625" size="0.0254" layer="28" rot="MR0"/>
 <attribute name="TP_SIGNAL_NAME" value="" x="55.03036875" y="69.176140625" size="1.778" layer="28" rot="MR0" display="off"/>
+<attribute name="VALUE" x="55.53836875" y="68.541140625" size="0.0254" layer="28" rot="MR0"/>
 </element>
 <element name="PTA5(1)" library="testpad" package="TP04SQ" value="TPTP04SQ" x="55.68518125" y="67.885053125" smashed="yes" rot="MR0">
 <attribute name="NAME" x="56.23508125" y="68.484953125" size="0.254" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="56.19318125" y="67.250053125" size="0.0254" layer="28" rot="MR0"/>
 <attribute name="TP_SIGNAL_NAME" value="" x="55.68518125" y="67.885053125" size="1.778" layer="28" rot="MR0" display="off"/>
+<attribute name="VALUE" x="56.19318125" y="67.250053125" size="0.0254" layer="28" rot="MR0"/>
 </element>
 <element name="PTA4(2)" library="testpad" package="TP04SQ" value="TPTP04SQ" x="55.68416875" y="68.53656875" smashed="yes" rot="MR0">
 <attribute name="NAME" x="56.23406875" y="69.13646875" size="0.254" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="56.42153125" y="67.91655625" size="0.0254" layer="28" rot="MR0"/>
 <attribute name="TP_SIGNAL_NAME" value="" x="55.68416875" y="68.53656875" size="1.778" layer="28" rot="MR0" display="off"/>
+<attribute name="VALUE" x="56.42153125" y="67.91655625" size="0.0254" layer="28" rot="MR0"/>
 </element>
 <element name="GND(4)" library="testpad" package="TP04SQ" value="TPTP04SQ" x="53.09260625" y="69.175884375" smashed="yes" rot="MR0">
 <attribute name="NAME" x="53.64250625" y="69.775784375" size="0.254" layer="26" rot="MR0"/>
-<attribute name="VALUE" x="53.60060625" y="68.540884375" size="0.0254" layer="28" rot="MR0"/>
 <attribute name="TP_SIGNAL_NAME" value="" x="53.09260625" y="69.175884375" size="1.778" layer="28" rot="MR0" display="off"/>
+<attribute name="VALUE" x="53.60060625" y="68.540884375" size="0.0254" layer="28" rot="MR0"/>
 </element>
 </elements>
 <signals>
 <signal name="S$9">
 <contactref element="R5" pad="1"/>
-<contactref element="REEDSCHALTER" pad="P$2"/>
+<contactref element="REED-SWITCH" pad="P$2"/>
 <contactref element="C1" pad="2"/>
 <contactref element="IC1" pad="20"/>
 <via x="55.101209375" y="70.52636875" extent="1-16" drill="0.1" diameter="0.12"/>
@@ -866,7 +878,7 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 <wire x1="48.675959375" y1="66.63434375" x2="48.675959375" y2="66.974115625" width="0.1016" layer="1"/>
 </signal>
 <signal name="N$4">
-<contactref element="REEDSCHALTER" pad="P$1"/>
+<contactref element="REED-SWITCH" pad="P$1"/>
 <contactref element="IC1" pad="19"/>
 <wire x1="55.719425" y1="65.28825" x2="55.719425" y2="63.974425" width="0.1" layer="1"/>
 <wire x1="55.719425" y1="63.974425" x2="55.1259375" y2="63.3809375" width="0.1" layer="1"/>
@@ -1106,6 +1118,13 @@ Bitte nur von autorisierten erfahrenen Nutzern anwenden!!!
 <wire x1="55.644796875" y1="68.53758125" x2="55.719425" y2="68.53825" width="0.1016" layer="1"/>
 </signal>
 </signals>
+<mfgpreviewcolors>
+<mfgpreviewcolor name="soldermaskcolor" color="0xC8008000"/>
+<mfgpreviewcolor name="silkscreencolor" color="0xFFFEFEFE"/>
+<mfgpreviewcolor name="backgroundcolor" color="0xFF282828"/>
+<mfgpreviewcolor name="coppercolor" color="0xFFFFBF00"/>
+<mfgpreviewcolor name="substratecolor" color="0xFF786E46"/>
+</mfgpreviewcolors>
 </board>
 </drawing>
 </eagle>
