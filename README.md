@@ -43,7 +43,12 @@ Further data and material may be made available upon reasonable request. Users a
 
 ## License and usage
 
-Data are shared for non‑commercial research purposes in accordance with institutional data‑use and animal‑ethics policies.
+Everything in this repository is released under the Creative Commons Attribution 4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to use, adapt and build on this material, including for commercial purposes, as long as you give appropriate credit by citing the publication listed below. No further restrictions apply to non-academic use.
+
+The firmware in `CodeWarrior_µC_IPGsoftware/` is written in assembly and C for the MC9S08QB4 microcontroller and was built with CodeWarrior under Windows.
 
 ---
 
