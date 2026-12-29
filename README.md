@@ -2,7 +2,7 @@
 
 Repository accompanying the manuscript (Frontiers in Neuroscience):
 
-> *“Wireless lightweight implantable pulse generators enable chronic dual‑channel deep brain stimulation in rodent disease models”*
+> *"Wireless lightweight implantable pulse generators enable chronic dual‑channel deep brain stimulation in rodent disease models"*
 
 This repository contains selected data, code, and additional supplementary materials related to the experiments and analyses presented in the manuscript. More data and material may be provided upon reasonable request.
 
@@ -14,19 +14,19 @@ The current structure of this repository is as follows:
 
 - **`expDBS/`**
   - **`CodeWarrior_µC_IPGsoftware/`**  
-    - Source code (Code Warrior) used for processing stimulation parameters throughout C & Assembler software.
+    - CodeWarrior project for the MC9S08QB4 microcontroller, including the C sources for the stimulation paradigms (20/100/130 Hz), reed-contact handling and status LED, plus the compiled project files.
   - **`Documents/`**  
-    - Additional documentation, extended FEM simulations.  
+    - Extended FEM simulation of the transmitting coil, supplementing Supplementary Figure 1C.
   - **`Electrode/`**  
-    - Renderings, plots and pictures.
+    - Macro photograph of a stimulating electrode with its lead wire on millimetre paper, and additional electrode documentation.
   - **`LTspice_circuit_simulations/`**
-    - Simulation files, supplementary and additional material.
+    - LTspice simulation files (`.asc`, `.raw`, `.log`) of the VBE-referenced h-bridge current source, together with the exported schematic and signal images. These form the basis of Supplementary Figure 3.
   - **`Schematic&Layout/`**  
-    - Schematics, layouted board files (EAGLE, FUSION), or firmware sources for the wireless lightweight implantable pulse generators.   
+    - EAGLE schematic and board layout (`.sch`, `.brd`) of the tiny IPG, with the corresponding exported TIFF images.
   - **`Statistics&Pictures/`**
-    - Data Analysis behavioral data, R-Studio plots or neurophysiological recordings.
+    - Statistical plots of the behavioural and histological analyses (manuscript Figures 2B, 2C and 3C) and a supplementary drawing. See the README in that folder for the mapping to the figures of the paper.
   - **`Videos/`**
-    - `SupplementaryVideo.mp4`: edited video of freely moving mice with implanted s-IPG systems from the 5 vs. 5 feasibility study (Supplementary Video of the manuscript).  
+    - `SupplementaryVideo1.mp4`: edited video of freely moving mice with implanted s-IPG systems from the 5 vs. 5 feasibility study (Supplementary Video 1 of the manuscript).  
   - **`README.md`**  
     - This file, describing the repository contents and usage.  
 
@@ -43,7 +43,6 @@ Further data and material may be made available upon reasonable request. Users a
 
 ## License and usage
 
-Unless otherwise stated, the code is open source (a formal license file will be added).  
 Data are shared for non‑commercial research purposes in accordance with institutional data‑use and animal‑ethics policies.
 
 ---
