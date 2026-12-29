@@ -6185,12 +6185,12 @@ MC9S08QB4</description>
 <sheets>
 <sheet>
 <plain>
-<text x="189.5475" y="26.035" size="2.54" layer="95" ratio="12">bipolarer biphasischer phasenversetzter Puls</text>
-<text x="27.94" y="140.0175" size="1.397" layer="95" ratio="12" rot="R90">Löt-Br</text>
-<text x="155.575" y="99.3775" size="1.778" layer="95" rot="R270">max. 20kOhm</text>
-<text x="112.0775" y="116.205" size="1.778" layer="250">3V source on/off</text>
-<text x="163.83" y="124.7775" size="1.778" layer="250">positiv output on/off</text>
-<text x="162.2425" y="65.405" size="1.778" layer="250">negativ output on/off</text>
+<text x="189.5475" y="26.035" size="2.54" layer="95" ratio="12">bipolar biphasic phase-shifted pulse</text>
+<text x="27.94" y="140.0175" size="1.397" layer="95" ratio="12" rot="R90">solder bridge</text>
+<text x="155.575" y="99.3775" size="1.778" layer="95" rot="R270">max. 20 kOhm</text>
+<text x="112.0775" y="116.205" size="1.778" layer="250">3 V source on/off</text>
+<text x="163.83" y="124.7775" size="1.778" layer="250">positive output on/off</text>
+<text x="162.2425" y="65.405" size="1.778" layer="250">negative output on/off</text>
 <text x="66.3575" y="105.0925" size="1.778" layer="250" rot="R90">Reset PTA5 (PIN1)</text>
 <text x="106.9975" y="94.2975" size="1.778" layer="250" rot="R90">out PTA1 (PIN15)</text>
 <text x="74.93" y="121.92" size="1.778" layer="250" rot="R270">in PTA0 (PIN16)</text>
